@@ -31,6 +31,10 @@ A modern redesign of the Xango Music website built with **Next.js 14**. It integ
 
 ## Project Structure
 - `/app`: Main application routes and layouts.
-- `/app/components`: Reusable UI components (Header, Footer, NewsFeed, etc.).
-- `/app/catalogue`: Record store and filtering logic.
-- `/app/magazine`: Editorial content and articles.
+- `/app/about`: About page.
+- `/app/catalogue`: Record store catalogue and filtering logic (`/app/catalogue/[id]` for individual album pages).
+- `/app/cart`: Shopping cart page.
+- `/app/xangoma`: Xangoma magazine — editorial content and articles.
+- `/app/news`: News page.
+- `/app/components`: Reusable UI components (Header, Footer, CatalogueGrid, CartContext, etc.).
+- `/app/data`: Static data (e.g. album catalogue).
