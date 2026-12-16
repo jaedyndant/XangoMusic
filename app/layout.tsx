@@ -7,11 +7,31 @@ import { CartProvider } from './components/CartContext'
 
 const inter = Inter({ subsets: ['latin'] })
 
+const siteUrl = 'https://xango-music.vercel.app'
+const siteTitle = 'Xango Music'
+const siteDescription = 'A modern, responsive redesign of the Xango Music website'
+const ogImage = '/images/logo/xango logo 2012.png'
+
 export const metadata: Metadata = {
-  title: 'Xango Music',
-  description: 'A modern, responsive redesign of the Xango Music website',
+  metadataBase: new URL(siteUrl),
+  title: siteTitle,
+  description: siteDescription,
   icons: {
     icon: '/favicon.svg',
+  },
+  openGraph: {
+    title: siteTitle,
+    description: siteDescription,
+    url: siteUrl,
+    siteName: siteTitle,
+    images: [{ url: ogImage }],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: siteTitle,
+    description: siteDescription,
+    images: [ogImage],
   },
 }
 
